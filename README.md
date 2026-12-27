@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Farshad Nick (Farshad nickfetrat)</h1>
-<h3 align="center">A passionate Devops Engineer</h3>
+<h3 align="center">A passionate CTO</h3>
 
-- 🔭 I’m currently working on **Adlas Company as Devops Team Lead**
+- 🔭 I’m currently working on **Devopsiran Company as CTO**
 
 - 📝 I regularly write articles on [packops.dev](packops.dev)
 
